@@ -1,7 +1,7 @@
 # Eulji Lab
 
 **Playable experiments in 2D animation and game development.**  
-게임을 만들며 실험한 기술을 직접 만져볼 수 있게 공개합니다.
+Try each prototype in your browser, then take the code apart.
 
 ## [NanoPortrait](https://github.com/Eulji-Lab/NanoPortrait)
 
@@ -9,6 +9,10 @@
 
 Drag to turn the head. Change the hairstyle mid-sentence. Watch the earrings follow the ears. The whole demo runs in your browser with Canvas and JavaScript.
 
-**[Try it live · 직접 움직여 보기](https://eulji-lab.github.io/NanoPortrait/)** · [Source](https://github.com/Eulji-Lab/NanoPortrait)
+**[Try it live](https://eulji-lab.github.io/NanoPortrait/)** · [Source](https://github.com/Eulji-Lab/NanoPortrait)
 
-턱에 머리카락이 붙던 초기 버전부터 지금까지, 실험 과정과 다음 작업은 [X @jirang_dev](https://x.com/jirang_dev)와 [Threads @uljirang](https://www.threads.com/@uljirang)에 공유합니다.
+In early tests, strands of hair stuck to the character’s chin. Separating the hair and face into layers let each move on its own.
+
+Follow the experiments on [X @jirang_dev](https://x.com/jirang_dev) or [Threads @uljirang](https://www.threads.com/@uljirang).
+
+[한국어 데모](https://eulji-lab.github.io/NanoPortrait/demo/?lang=ko)
